@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Calculadora de Puff Daddy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-calculator"></i>
+                <h1>Calculadora de Puff Daddy</h1>
+            </div>
+            <div class="theme-toggle">
+                <span>Tema Oscuro</span>
+                <label class="switch">
+                    <input type="checkbox" id="themeToggle" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </header>
+
+        <main>
+            <div class="calculator">
+                <div class="display-container">
+                    <div class="display-history" id="history"></div>
+                    <input type="text" class="display" id="display" value="0" readonly>
+                </div>
+                
+                <div class="buttons">
+                    <div class="row">
+                        <button class="btn function" data-action="clear"><i class="fas fa-backspace"></i> C</button>
+                        <button class="btn function" data-action="clearEntry">CE</button>
+                        <button class="btn function" data-action="percent">%</button>
+                        <button class="btn operator" data-action="divide"><i class="fas fa-divide"></i></button>
+                    </div>
+                    
+                    <div class="row">
+                        <button class="btn number" data-value="7">7</button>
+                        <button class="btn number" data-value="8">8</button>
+                        <button class="btn number" data-value="9">9</button>
+                        <button class="btn operator" data-action="multiply"><i class="fas fa-times"></i></button>
+                    </div>
+                    
+                    <div class="row">
+                        <button class="btn number" data-value="4">4</button>
+                        <button class="btn number" data-value="5">5</button>
+                        <button class="btn number" data-value="6">6</button>
+                        <button class="btn operator" data-action="subtract"><i class="fas fa-minus"></i></button>
+                    </div>
+                    
+                    <div class="row">
+                        <button class="btn number" data-value="1">1</button>
+                        <button class="btn number" data-value="2">2</button>
+                        <button class="btn number" data-value="3">3</button>
+                        <button class="btn operator" data-action="add"><i class="fas fa-plus"></i></button>
+                    </div>
+                    
+                    <div class="row">
+                        <button class="btn number" data-value="0">0</button>
+                        <button class="btn number" data-value=".">.</button>
+                        <button class="btn equals" data-action="equals"><i class="fas fa-equals"></i></button>
+                        <button class="btn operator" data-action="power"><i class="fas fa-superscript"></i></button>
+                    </div>
+                    
+                    <div class="row special-functions">
+                        <button class="btn special" data-action="sqrt"><i class="fas fa-square-root-alt"></i></button>
+                        <button class="btn special" data-action="square"><i class="fas fa-square"></i></button>
+                        <button class="btn special" data-action="sin">sin</button>
+                        <button class="btn special" data-action="cos">cos</button>
+                        <button class="btn special" data-action="tan">tan</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sidebar">
+                <div class="memory-section">
+                    <h3><i class="fas fa-memory"></i> Memoria</h3>
+                    <div class="memory-buttons">
+                        <button class="btn memory" id="memoryClear">MC</button>
+                        <button class="btn memory" id="memoryRecall">MR</button>
+                        <button class="btn memory" id="memoryAdd">M+</button>
+                        <button class="btn memory" id="memorySubtract">M-</button>
+                        <button class="btn memory" id="memoryStore">MS</button>
+                    </div>
+                    <div class="memory-display">
+                        <span>Memoria:</span>
+                        <span id="memoryValue">0</span>
+                    </div>
+                </div>
+                
+                <div class="history-section">
+                    <h3><i class="fas fa-history"></i> Historial</h3>
+                    <div class="history-list" id="historyList">
+                        <!-- El historial se generará dinámicamente -->
+                    </div>
+                    <button class="btn clear-history" id="clearHistory">Limpiar Historial</button>
+                </div>
+                
+                <div class="extra-features">
+                    <h3><i class="fas fa-star"></i> Funciones Extra</h3>
+                    <div class="feature-buttons">
+                        <button class="btn feature" id="toggleMode">Modo Científico</button>
+                        <button class="btn feature" id="copyResult">Copiar Resultado</button>
+                        <button class="btn feature" id="randomNumber">Número Aleatorio</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>© 2023 Calculadora de Puff Daddy - Todas las operaciones con estilo</p>
+            <div class="footer-icons">
+                <i class="fas fa-music"></i>
+                <i class="fas fa-gem"></i>
+                <i class="fas fa-crown"></i>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
